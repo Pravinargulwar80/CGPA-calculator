@@ -1,0 +1,120 @@
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
+
+:root {
+  --bg: #0a0a0a;
+  --text: #ffffff;
+  --card: rgba(30, 30, 30, 0.8);
+  --glow: cyan;
+}
+
+.light {
+  --bg: #f0f0f0;
+  --text: #000000;
+  --card: #ffffff;
+  --glow: #0077ff;
+}
+
+.container {
+  width: 420px;
+  background: var(--card);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 0 25px var(--glow), 0 0 50px var(--glow) inset;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-shadow: 0 0 12px var(--glow);
+}
+
+.subject {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+input, select {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  width: 45%;
+}
+
+.deleteBtn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.deleteBtn:hover {
+  background: darkred;
+  box-shadow: 0 0 10px red;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: var(--glow);
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px var(--glow), 0 0 30px var(--glow) inset;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 22px;
+  text-shadow: 0 0 10px var(--glow);
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+#themeBtn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  background: var(--glow);
+}
